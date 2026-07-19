@@ -1,16 +1,36 @@
 # Hi, I'm Qader 👋
 
 ## About Me
-- 🎓 Civil Engineer
-- 💻 Learning Python
-- 📈 Interested in Algorithmic Trading
-- 🚀 Building projects and improving my programming skills
 
-## Current Goals
-- Learn Python
-- Build useful projects
-- Grow my GitHub portfolio
+🎓 Civil Engineer 
+💻 Learning Python and Software Development 
+📈 Interested in Algorithmic Trading and Financial Markets 
+🚀 Building projects and improving my programming skills 
 
-## Connect with Me
-- LinkedIn (Coming Soon) ## Hi there 👋
+## Skills
 
+- Python 🐍
+- Git & GitHub
+- HTML / CSS
+- Problem Solving
+- Engineering & Technical Analysis
+
+## Current Learning Journey
+
+- Python Programming
+- Automation with Python
+- Building useful applications
+- Creating open-source projects
+
+## Projects
+
+🔹 Python Learning Repository 
+🔹 Landing Page Projects 
+
+## Goals
+
+My goal is to combine engineering experience with programming skills and create useful software projects.
+
+---
+
+⭐ Thanks for visiting my profile! 
